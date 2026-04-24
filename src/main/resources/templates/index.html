@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>🐋 My Profile 🐋</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Heading -->
+    <h1>🌸 Student Profile 🌸</h1>
+
+    <!-- Paragraph -->
+    <p class="highlight">
+    Hi! Welcome to my profile page ✨  
+    <br>Here you can find some basic information about me and my interests.
+    </p>
+
+    <!-- Image-->
+    <img th:src="@{/image/IMG_6187.jpeg}" alt="Profile Image">
+
+    <!-- List -->
+    <h3>✨ My Details ✨</h3>
+    <ul>
+        <li>👤 Name: <span th:text="${student.name}">Alicia</span></li>
+        <li>🎓 Major: <span th:text="${student.major}">Computer Science</span></li>
+        <li>🎂 Age: <span th:text="${student.age}">19</span></li>
+        <li>🎶 Hobby: <span th:text="${student.hobby}">Listening to Music</span></li>
+    </ul>
+
+    <!-- Button -->
+    <button onclick="showMessage()">Click Me 💖</button>
+    <button onclick="toggleDarkMode()">🌙 Dark Mode</button>
+
+</div>
+
+<!-- JavaScript -->
+<script th:src="@{/js/script.js}"></script>
+
+</body>
+</html>
